@@ -3,7 +3,9 @@
 </h1>
 
 <p align="center">
-  <strong>Live Demo:</strong> <a href="https://travelmind-deployment.vercel.app/">travelmind-deployment.vercel.app</a>
+  🌐 <strong><a href="https://travelmind-deployment.vercel.app/">Live Demo</a></strong>
+  &nbsp;|&nbsp;
+  🎥 <strong><a href="https://youtu.be/ZBlo_w9xz7I">Demo Video</a></strong>
 </p>
 
 <p align="center">
